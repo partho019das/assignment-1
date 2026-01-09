@@ -407,11 +407,89 @@ background-color: transparent;
 .end{
   text-align: center;
   padding: 10px;
+  margin: 0 auto;
+  background-color: #f7f6f2;
+  height: 384px;
+  width:1360px ;
 }
 .end .footer1{ padding: 15px;
   font-size: 16px;
 font-weight: 500;
 color: #627382;}
+
+.end2 {
+  width: 100%;
+  max-width: 1600px;
+  height: 250px;
+  background-color: #16032e;
+  position: relative;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 80px;
+  box-sizing: border-box;
+}
+
+
+.end2 .logo {
+  padding: 0;
+  height: 80px; 
+}
+
+
+.social {
+  text-align: right;
+  
+}
+
+.end2 p {
+  color: white;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  padding-right: 20px;
+}
+
+
+.icons {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+}
+
+.icons img {
+  width: 30px; 
+  height: auto;
+  padding: 0;
+}
+
+
+.footer-bottom {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  text-align: center;
+}
+
+
+.line {
+  height: 1px;
+  background-color: rgba(255,255,255,0.25);
+  margin-bottom: 8px;
+}
+
+
+.footer-bottom p {
+  color: rgba(255,255,255,0.8);
+  font-size: 14px;
+  margin: 0;
+}
+
+
 
 
 
