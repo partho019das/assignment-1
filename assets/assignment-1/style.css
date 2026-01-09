@@ -1,0 +1,344 @@
+*{margin: 0px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+     background-color: #fff;
+
+}
+         /* shear style */
+
+.font{
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 
+  'Segoe UI', sans-serif;
+}
+
+.btn{
+       background-color: #30b868;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  height: 38px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none; 
+    
+}
+
+.btn:hover{background-color: red;}
+
+
+       /* Main style */
+header{
+
+    padding-top: 16px;
+    }
+
+nav {
+  width: 1360px;
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+}
+
+nav .menu {
+  display: flex;
+  list-style: none;
+  gap: 28px;
+  align-items: center;
+}
+
+nav .menu a {
+    text-decoration: none;
+  font-size: 16px;
+  color: #000;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+nav .btn {
+  display: flex;
+  align-items: center;
+}
+
+
+.image{
+       width: 1600px;
+       height: 674;
+       display: block;
+    margin: 0px auto;
+}
+#hero {
+  position: relative;
+  width: 100%;
+}
+
+.hero-content {
+  position: absolute; 
+  top: 50%;             
+  left: 50%;           
+  transform: translate(-50%, -50%); 
+  text-align: center;
+  color: white;          
+}
+
+
+.hero-content .access {
+  display: inline-flex;
+  margin: 20px auto 0;
+  background-color: #fff;
+  border-radius: 15px;
+  text-align: center;
+  color:#30b868;
+  padding: 5px;
+  width: 229px;
+  height: 35px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+img{
+         display:block;
+}
+
+
+.hero-content .private{
+
+                   padding: 10px;  
+}
+
+.hero-content .think{ font-size: 48px;
+    font-weight: 700px;
+    color: #fff;
+}
+
+.hero-content .taking{ font-size: 48px;
+    font-weight: 700px;
+    color: #30b868;
+  
+}
+
+.vault-btn {
+  margin-top: 25px;  
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vault-btn:hover{
+background-color: red;
+}
+
+.vault-btn1{
+  margin-top: 25px;  
+  padding: 15px 30px;
+  font-size: 18px;
+  color: white;
+  border: 1px solid white;
+  border-radius: 8px;
+  cursor: pointer;
+background-color: transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vault-btn1:hover{
+
+  border: 2px solid red;
+}
+
+.vault-btn1 img{
+                   height: 20px;
+                   width: 20px;
+                  }
+
+.body1{text-align: center;
+  padding: 20px;}
+
+.card {
+  height: 300px;
+  width: 322px;
+  background-color: #fdf9f9;
+  box-shadow: 0 1px 1px;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;       
+  justify-content: flex-start;  
+  align-items: center;          
+  padding-top: 30px;            
+}
+
+.card-image {
+  background-color: #F95555;
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  padding: 14px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: content-box;
+  margin-bottom: 20px;        
+}
+
+.card .h-1 {
+  font-size: 35px;
+  margin: 0 0 10px 0;          
+  text-align: center;
+}
+
+.card p {
+  font-size: 14px;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+}
+
+
+.card1 {
+  height: 300px;
+  width: 322px;
+  background-color: #fdf9f9;
+  box-shadow: 0 1px 1px;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;       
+  justify-content: flex-start;  
+  align-items: center;          
+  padding-top: 30px;            
+}
+
+.card-image {
+  background-color: #F95555;
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  padding: 14px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: content-box;
+  margin-bottom: 20px;        
+}
+
+.card1 .h-2 {
+  font-size: 35px;
+  margin: 0 0 10px 0;          
+  text-align: center;
+ 
+}
+
+.card1 p {
+  font-size: 14px;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.card2 {
+  height: 300px;
+  width: 322px;
+  background-color: #fdf9f9;
+  box-shadow: 0 1px 1px;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;       
+  justify-content: flex-start;  
+  align-items: center;          
+  padding-top: 30px;            
+}
+
+.card-image {
+  background-color: #F95555;
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  padding: 14px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: content-box;
+  margin-bottom: 20px;        
+}
+
+.card2 .h-3 {
+  font-size: 30px;
+  margin: 0 0 10px 0;          
+  text-align: center;
+}
+
+.card3 p {
+  font-size: 14px;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.card3 {
+  height: 300px;
+  width: 322px;
+  background-color: #fdf9f9;
+  box-shadow: 0 1px 1px;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;       
+  justify-content: flex-start;  
+  align-items: center;          
+  padding-top: 30px;            
+}
+
+.card-image {
+  background-color: #F95555;
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  padding: 14px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: content-box;
+  margin-bottom: 20px;        
+}
+
+.card3 .h-4 {
+  font-size: 35px;
+  margin: 0 0 10px 0;          
+  text-align: center;
+
+}
+
+.card3 p {
+  font-size: 14px;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.card-containt{
+
+  display: flex;
+  padding: 20px;
+  gap: 25px;
+}
